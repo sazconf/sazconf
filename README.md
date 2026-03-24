@@ -1,5 +1,34 @@
 # 💫 About Me:
-Hi, I'm Sazzad Hossain<br><br>🎓 Bachelor of Information Technology student (Semester 5) — Bangladesh<br><br>Focused on networking, cloud infrastructure, and system-level technologies, with research interest in distributed systems, network architecture, and large-scale computing environments.<br><br>Currently working on networking labs, cloud deployment, and real-world system projects to build strong practical and academic foundations.<br><br>Interests<br><br>- Computer Networks<br>- Cloud & Infrastructure<br>- Distributed Systems<br>- Cybersecurity<br>- System Architecture<br>- Applied Machine Learning in systems<br><br>Projects<br><br>- Network simulations and topology design<br>- Cloud server deployment<br>- Linux / VPS system setup<br>- Distributed / system project (planned)<br>- ML integration project (planned)
+Hi, I'm Sazzad Hossain 👋  
+
+🎓 Bachelor of Information Technology student (Semester 5) — Bangladesh  
+
+💻 Focused on networking, cloud infrastructure, and system-level technologies,  
+with research interest in distributed systems, network architecture,  
+and large-scale computing environments.  
+
+🛠️ Currently working on networking labs, cloud deployment,  
+and real-world system projects to build strong practical  
+and academic foundations.  
+
+
+## 🚀 Interests
+
+- 🌐 Computer Networks  
+- ☁️ Cloud & Infrastructure  
+- 🧩 Distributed Systems  
+- 🔐 Cybersecurity  
+- 🏗️ System Architecture  
+- 🤖 Applied Machine Learning in Systems  
+
+
+## 📌 Projects
+
+- 🧪 Network simulations and topology design  
+- ☁️ Cloud server deployment  
+- 🐧 Linux / VPS system setup  
+- 🔗 Distributed / system project (planned)  
+- 🤖 ML integration project (planned)
 
 
 ## 🌐 Socials:
